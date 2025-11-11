@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmnls:th="https://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Spring Boot　課題</title>
+<meta name="viewport" content="width=device-width.initial-scale=1.0">
+</head>
+<body>
+	<h2>ToDoリスト</h2>
+	<table border="1.0">
+		<thead>
+			<tr>
+				<th>ID</th>
+				<th>タイトル</th>
+				<th>優先度</th>
+				<th>ステータス</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr th:each="task : ${list}">
+				<td th:text="${task.getUserId()}"></td>
+				<td th:text="${task.getTitle()}"></td>
+				<td th:text="${task.getPriority()}"></td>
+				<td th:text="${task.getStatus()}"></td>
+			</tr>
+		</tbody>
+	</table>
+
+</body>
+</html>
